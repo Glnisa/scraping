@@ -1,0 +1,550 @@
+[
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺248",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺248",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺286",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺286",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺358",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺358",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺622",
+        "internet": "60 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺622",
+        "internet": "60 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺170",
+        "internet": "4 GB + 4 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺170",
+        "internet": "4 GB + 4 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺250",
+        "internet": "8 GB + 8 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺250",
+        "internet": "8 GB + 8 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺310",
+        "internet": "12 GB + 12 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺310",
+        "internet": "12 GB + 12 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺360",
+        "internet": "16 GB + 16 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺360",
+        "internet": "16 GB + 16 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "WhatsApp (Sınırsız)"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺205",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺205",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺234",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺234",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺300",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺300",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺390",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺390",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺616",
+        "internet": "40 GB",
+        "dakika": "2500 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "TikTok",
+                "Instagram",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Messenger",
+                "Spotify"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺616",
+        "internet": "40 GB",
+        "dakika": "2500 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "TikTok",
+                "Instagram",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Messenger",
+                "Spotify"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺680",
+        "internet": "30 GB",
+        "dakika": "2000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "TikTok",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Messenger"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺680",
+        "internet": "30 GB",
+        "dakika": "2000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "TikTok",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Messenger"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺1080",
+        "internet": "50 GB",
+        "dakika": "3000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "TikTok",
+                "YouTube",
+                "Instagram",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Spotify"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺1080",
+        "internet": "50 GB",
+        "dakika": "3000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "TikTok",
+                "YouTube",
+                "Instagram",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Spotify"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺1380",
+        "internet": "80 GB",
+        "dakika": "4000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "YouTube",
+                "Instagram",
+                "Netflix",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Messenger"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Vodafone Red Tarifesi",
+        "fiyat": "₺1380",
+        "internet": "80 GB",
+        "dakika": "4000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [
+                "YouTube",
+                "Instagram",
+                "Netflix",
+                "WhatsApp (Sınırsız)",
+                "Facebook",
+                "Messenger"
+            ],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺140",
+        "internet": "2 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺140",
+        "internet": "2 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺160",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺160",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺193",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺193",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺250",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺250",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "avantajlar": {
+            "uygulamalar": [],
+            "marka_firsatlari": []
+        },
+        "ekstra_bilgiler": []
+    }
+]

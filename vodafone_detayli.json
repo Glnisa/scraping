@@ -1,0 +1,472 @@
+[
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺248",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺248",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺286",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺286",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺358",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺358",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺622",
+        "internet": "60 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺622",
+        "internet": "60 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺170",
+        "internet": "4 GB + 4 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺170",
+        "internet": "4 GB + 4 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺250",
+        "internet": "8 GB + 8 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺250",
+        "internet": "8 GB + 8 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺310",
+        "internet": "12 GB + 12 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺310",
+        "internet": "12 GB + 12 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺360",
+        "internet": "16 GB + 16 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "SOSYAL MEDYA",
+        "fiyat": "₺360",
+        "internet": "16 GB + 16 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp"
+        ],
+        "diger_ozellikler": [
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺205",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺205",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺234",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺234",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺300",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺300",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺390",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "Tarifeyi seç",
+        "fiyat": "₺390",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺616",
+        "internet": "40 GB",
+        "dakika": "2500 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Spotify",
+            "TikTok",
+            "Instagram",
+            "Facebook",
+            "Messenger"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺616",
+        "internet": "40 GB",
+        "dakika": "2500 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Spotify",
+            "TikTok",
+            "Instagram",
+            "Facebook",
+            "Messenger"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺680",
+        "internet": "30 GB",
+        "dakika": "2000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Messenger",
+            "TikTok",
+            "Facebook"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺680",
+        "internet": "30 GB",
+        "dakika": "2000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Messenger",
+            "TikTok",
+            "Facebook"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺1080",
+        "internet": "50 GB",
+        "dakika": "3000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Spotify",
+            "TikTok",
+            "Instagram",
+            "Facebook",
+            "YouTube"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar",
+            "+1"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺1080",
+        "internet": "50 GB",
+        "dakika": "3000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Spotify",
+            "TikTok",
+            "Instagram",
+            "Facebook",
+            "YouTube"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar",
+            "+1"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺1380",
+        "internet": "80 GB",
+        "dakika": "4000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Instagram",
+            "Facebook",
+            "YouTube",
+            "Messenger"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar",
+            "+3"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺1380",
+        "internet": "80 GB",
+        "dakika": "4000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [
+            "WhatsApp",
+            "Instagram",
+            "Facebook",
+            "YouTube",
+            "Messenger"
+        ],
+        "diger_ozellikler": [
+            "Sınırsız ek uygulamalar",
+            "+3"
+        ]
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺140",
+        "internet": "2 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺140",
+        "internet": "2 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺160",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺160",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺193",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺193",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺250",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    },
+    {
+        "tarife_adi": "12 ay sabit fiyat",
+        "fiyat": "₺250",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "sinirsiz_uygulamalar": [],
+        "diger_ozellikler": []
+    }
+]

@@ -1,0 +1,562 @@
+[
+    {
+        "raw_id": "tariff-container-21309",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "10 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺248",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21309",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "10 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺248",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21310",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "20 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺286",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21310",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "20 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺286",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21311",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "30 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺358",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21311",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "30 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺358",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21312",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "60 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺622",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21312",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "60 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺622",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21259",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "4 GB + 4 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺170",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-21259",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "4 GB + 4 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺170",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21260",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "8 GB + 8 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺250",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-21260",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "8 GB + 8 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺250",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21261",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "12 GB + 12 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺310",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-21261",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "12 GB + 12 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺310",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21262",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "16 GB + 16 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺360",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-21262",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "16 GB + 16 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺360",
+        "ozellikler": [
+            "SOSYAL MEDYA",
+            "VE OYUNLAR",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21263",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21263",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21264",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21264",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21265",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21265",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21313",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "5 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺205",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21313",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "5 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺205",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21314",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "10 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺234",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21314",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "10 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺234",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21251",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "20 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺300",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21251",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "20 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺300",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21027",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "30 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺390",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21027",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "30 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺390",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21252",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21252",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21028",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21028",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21253",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-21253",
+        "tarife_adi": "Belirlenemedi",
+        "internet": "Yok",
+        "dakika": "Yok",
+        "sms": "Yok",
+        "fiyat": "Belirlenemedi",
+        "ozellikler": []
+    },
+    {
+        "raw_id": "tariff-container-21266",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "40 GB",
+        "dakika": "2500 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺616",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-21266",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "40 GB",
+        "dakika": "2500 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺616",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21082",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "30 GB",
+        "dakika": "2000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺680",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-21082",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "30 GB",
+        "dakika": "2000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺680",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21084",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "50 GB",
+        "dakika": "3000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺1080",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar",
+            "+1"
+        ]
+    },
+    {
+        "raw_id": "tariff-21084",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "50 GB",
+        "dakika": "3000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺1080",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar",
+            "+1"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21085",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "80 GB",
+        "dakika": "4000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺1380",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar",
+            "+3"
+        ]
+    },
+    {
+        "raw_id": "tariff-21085",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "80 GB",
+        "dakika": "4000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺1380",
+        "ozellikler": [
+            "12 ay sabit fiyat",
+            "Sınırsız ek uygulamalar",
+            "+3"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21315",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "2 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺140",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21315",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "2 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺140",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21206",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "5 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺160",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21206",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "5 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺160",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21203",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "10 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺193",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21203",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "10 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺193",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-container-21204",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "20 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺250",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    },
+    {
+        "raw_id": "tariff-21204",
+        "tarife_adi": "Tarifeyi seç",
+        "internet": "20 GB",
+        "dakika": "1000 DK + 250 SMS",
+        "sms": "Yok",
+        "fiyat": "₺250",
+        "ozellikler": [
+            "12 ay sabit fiyat"
+        ]
+    }
+]
