@@ -1,5 +1,85 @@
 [
     {
+        "tarife_adi": "Firsat 5 GB 2025 Tarifesi",
+        "fiyat": "₺205",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 5 GB 2025 Tarifesi",
+        "fiyat": "₺205",
+        "internet": "5 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 10 GB 2025 Tarifesi",
+        "fiyat": "₺234",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 10 GB 2025 Tarifesi",
+        "fiyat": "₺234",
+        "internet": "10 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 20GB 2025 Tarifesi",
+        "fiyat": "₺300",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 20GB 2025 Tarifesi",
+        "fiyat": "₺300",
+        "internet": "20 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 30GB 2025 Tarifesi",
+        "fiyat": "₺390",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Firsat 30GB 2025 Tarifesi",
+        "fiyat": "₺390",
+        "internet": "30 GB",
+        "dakika": "1000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
         "tarife_adi": "Online Firsat 2025 10 GB Paketi",
         "fiyat": "₺248",
         "internet": "10 GB",
@@ -76,6 +156,126 @@
         "dakika": "1000 DK",
         "sms": "250 SMS",
         "uygulamalar": [],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Red Sınırsız Sosyal 40 GB Paketi",
+        "fiyat": "₺616",
+        "internet": "40 GB",
+        "dakika": "2500 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "Messenger",
+            "WhatsApp (Sınırsız)",
+            "Facebook",
+            "Instagram"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Red Sınırsız Sosyal 40 GB Paketi",
+        "fiyat": "₺616",
+        "internet": "40 GB",
+        "dakika": "2500 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "Messenger",
+            "WhatsApp (Sınırsız)",
+            "Facebook",
+            "Instagram"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Yeni Red 30GB Sınırsız TikTok Paketi",
+        "fiyat": "₺680",
+        "internet": "30 GB",
+        "dakika": "2000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "Messenger",
+            "WhatsApp (Sınırsız)",
+            "Facebook"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Yeni Red 30GB Sınırsız TikTok Paketi",
+        "fiyat": "₺680",
+        "internet": "30 GB",
+        "dakika": "2000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "Messenger",
+            "WhatsApp (Sınırsız)",
+            "Facebook"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Yeni Red 50GB Sınırsız Video Paketi",
+        "fiyat": "₺1080",
+        "internet": "50 GB",
+        "dakika": "3000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "WhatsApp (Sınırsız)",
+            "YouTube",
+            "Facebook",
+            "Instagram",
+            "Messenger"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Yeni Red 50GB Sınırsız Video Paketi",
+        "fiyat": "₺1080",
+        "internet": "50 GB",
+        "dakika": "3000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "WhatsApp (Sınırsız)",
+            "YouTube",
+            "Facebook",
+            "Instagram",
+            "Messenger"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Yeni Red 80GB Sınırsız Eglence Paketi",
+        "fiyat": "₺1380",
+        "internet": "80 GB",
+        "dakika": "4000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "YouTube",
+            "WhatsApp (Sınırsız)",
+            "Facebook",
+            "Instagram"
+        ],
+        "markalar": [],
+        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
+    },
+    {
+        "tarife_adi": "Yeni Red 80GB Sınırsız Eglence Paketi",
+        "fiyat": "₺1380",
+        "internet": "80 GB",
+        "dakika": "4000 DK",
+        "sms": "250 SMS",
+        "uygulamalar": [
+            "YouTube",
+            "WhatsApp (Sınırsız)",
+            "Facebook",
+            "Instagram"
+        ],
         "markalar": [],
         "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
     },
@@ -171,206 +371,6 @@
         "sms": "250 SMS",
         "uygulamalar": [
             "WhatsApp (Sınırsız)"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 5 GB 2025 Tarifesi",
-        "fiyat": "₺205",
-        "internet": "5 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 5 GB 2025 Tarifesi",
-        "fiyat": "₺205",
-        "internet": "5 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 10 GB 2025 Tarifesi",
-        "fiyat": "₺234",
-        "internet": "10 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 10 GB 2025 Tarifesi",
-        "fiyat": "₺234",
-        "internet": "10 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 20GB 2025 Tarifesi",
-        "fiyat": "₺300",
-        "internet": "20 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 20GB 2025 Tarifesi",
-        "fiyat": "₺300",
-        "internet": "20 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 30GB 2025 Tarifesi",
-        "fiyat": "₺390",
-        "internet": "30 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Firsat 30GB 2025 Tarifesi",
-        "fiyat": "₺390",
-        "internet": "30 GB",
-        "dakika": "1000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Red Sınırsız Sosyal 40 GB Paketi",
-        "fiyat": "₺616",
-        "internet": "40 GB",
-        "dakika": "2500 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "WhatsApp (Sınırsız)",
-            "Instagram",
-            "Messenger"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Red Sınırsız Sosyal 40 GB Paketi",
-        "fiyat": "₺616",
-        "internet": "40 GB",
-        "dakika": "2500 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "WhatsApp (Sınırsız)",
-            "Instagram",
-            "Messenger"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Yeni Red 30GB Sınırsız TikTok Paketi",
-        "fiyat": "₺680",
-        "internet": "30 GB",
-        "dakika": "2000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "WhatsApp (Sınırsız)",
-            "Messenger"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Yeni Red 30GB Sınırsız TikTok Paketi",
-        "fiyat": "₺680",
-        "internet": "30 GB",
-        "dakika": "2000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "WhatsApp (Sınırsız)",
-            "Messenger"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Yeni Red 50GB Sınırsız Video Paketi",
-        "fiyat": "₺1080",
-        "internet": "50 GB",
-        "dakika": "3000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "WhatsApp (Sınırsız)",
-            "Messenger",
-            "Instagram",
-            "YouTube"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Yeni Red 50GB Sınırsız Video Paketi",
-        "fiyat": "₺1080",
-        "internet": "50 GB",
-        "dakika": "3000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "WhatsApp (Sınırsız)",
-            "Messenger",
-            "Instagram",
-            "YouTube"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Yeni Red 80GB Sınırsız Eglence Paketi",
-        "fiyat": "₺1380",
-        "internet": "80 GB",
-        "dakika": "4000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "YouTube",
-            "WhatsApp (Sınırsız)",
-            "Messenger"
-        ],
-        "markalar": [],
-        "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."
-    },
-    {
-        "tarife_adi": "Yeni Red 80GB Sınırsız Eglence Paketi",
-        "fiyat": "₺1380",
-        "internet": "80 GB",
-        "dakika": "4000 DK",
-        "sms": "250 SMS",
-        "uygulamalar": [
-            "Facebook",
-            "YouTube",
-            "WhatsApp (Sınırsız)",
-            "Messenger"
         ],
         "markalar": [],
         "genel_kampanya_notu": "Bu tarife genel bir kampanyaya dahil olabilir."

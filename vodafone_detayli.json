@@ -262,12 +262,12 @@
         "dakika": "2500 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
-            "WhatsApp",
-            "Spotify",
-            "TikTok",
             "Instagram",
             "Facebook",
-            "Messenger"
+            "TikTok",
+            "Messenger",
+            "WhatsApp",
+            "Spotify"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar"
@@ -280,12 +280,12 @@
         "dakika": "2500 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
-            "WhatsApp",
-            "Spotify",
-            "TikTok",
             "Instagram",
             "Facebook",
-            "Messenger"
+            "TikTok",
+            "Messenger",
+            "WhatsApp",
+            "Spotify"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar"
@@ -298,10 +298,10 @@
         "dakika": "2000 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
-            "WhatsApp",
             "Messenger",
-            "TikTok",
-            "Facebook"
+            "WhatsApp",
+            "Facebook",
+            "TikTok"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar"
@@ -314,10 +314,10 @@
         "dakika": "2000 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
-            "WhatsApp",
             "Messenger",
-            "TikTok",
-            "Facebook"
+            "WhatsApp",
+            "Facebook",
+            "TikTok"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar"
@@ -330,12 +330,12 @@
         "dakika": "3000 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
-            "WhatsApp",
-            "Spotify",
-            "TikTok",
-            "Instagram",
             "Facebook",
-            "YouTube"
+            "TikTok",
+            "Messenger",
+            "WhatsApp",
+            "YouTube",
+            "Spotify"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar",
@@ -349,12 +349,12 @@
         "dakika": "3000 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
-            "WhatsApp",
-            "Spotify",
-            "TikTok",
-            "Instagram",
             "Facebook",
-            "YouTube"
+            "TikTok",
+            "Messenger",
+            "WhatsApp",
+            "YouTube",
+            "Spotify"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar",
@@ -368,11 +368,10 @@
         "dakika": "4000 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
+            "Messenger",
             "WhatsApp",
-            "Instagram",
-            "Facebook",
             "YouTube",
-            "Messenger"
+            "Facebook"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar",
@@ -386,11 +385,10 @@
         "dakika": "4000 DK",
         "sms": "250 SMS",
         "sinirsiz_uygulamalar": [
+            "Messenger",
             "WhatsApp",
-            "Instagram",
-            "Facebook",
             "YouTube",
-            "Messenger"
+            "Facebook"
         ],
         "diger_ozellikler": [
             "Sınırsız ek uygulamalar",
